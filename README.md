@@ -89,7 +89,7 @@ sudo cat /var/log/cloud-init-output.log
 sudo docker logs pufferpanel
 sudo docker exec -it pufferpanel /bin/sh
 
-# Create a PufferPanel admin user (the stack no longer creates one)
+# Create a PufferPanel admin user 
 sudo docker exec -it pufferpanel /pufferpanel/bin/pufferpanel user add --name <name> --email <email> --password <password> --admin
 ```
 

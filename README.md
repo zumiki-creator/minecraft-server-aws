@@ -90,6 +90,9 @@ sudo docker logs pufferpanel
 sudo docker exec -it pufferpanel /bin/sh
 
 # Create a PufferPanel admin user 
+
+sudo docker exec -it pufferpanel /pufferpanel/bin/pufferpanel user add
+
 sudo docker exec -it pufferpanel /pufferpanel/bin/pufferpanel user add --name <name> --email <email> --password <password> --admin
 ```
 
